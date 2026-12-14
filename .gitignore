@@ -1,0 +1,5 @@
+.env
+scope.txt
+data/
+.lock
+*.log
